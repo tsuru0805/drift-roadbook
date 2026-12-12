@@ -8,6 +8,8 @@
 
 简体中文 | [English](README.en.md)
 
+[最新版本与更新记录](CHANGELOG.md)
+
 </div>
 
 ---

@@ -9,6 +9,8 @@ Self-hosted. MCP tools + a one-page roadbook.
 
 [简体中文](README.md) | English
 
+[Latest version and changelog (in Chinese)](CHANGELOG.md)
+
 </div>
 
 ---
